@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Trips · KLC — Korean Lines Corp.</title>
+<script src="js/theme.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="rail" aria-label="Primary">
+    <a href="dashboard.html" class="rail-logo">K</a>
+    <div class="rail-nav">
+      <a href="dashboard.html" class="rail-btn" data-page="dashboard.html"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+      <a href="explore.html" class="rail-btn" data-page="explore.html"><i class="bi bi-compass"></i><span>Explore</span></a>
+      <a href="plan-trip.html" class="rail-btn" data-page="plan-trip.html"><i class="bi bi-signpost-split"></i><span>Plan</span></a>
+      <a href="my-trips.html" class="rail-btn active" data-page="my-trips.html"><i class="bi bi-ticket-perforated"></i><span>Trips</span></a>
+      <a href="rewards.html" class="rail-btn" data-page="rewards.html"><i class="bi bi-award"></i><span>Rewards</span></a>
+    </div>
+    <a href="profile.html" class="rail-foot" data-user-initials>KL</a>
+  </nav>
+
+  <main class="main-area">
+
+    <header class="topbar reveal">
+      <div>
+        <span class="eyebrow">Your journeys</span>
+        <h1 style="margin-top:8px;">My Trips</h1>
+      </div>
+      <div class="topbar-tools">
+        <a href="plan-trip.html" class="btn-klc btn-klc-primary btn-klc-sm"><i class="bi bi-plus-lg"></i>&nbsp; Add Trip</a>
+        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#notifOffcanvas" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+        <a href="profile.html" class="profile-avatar" data-user-initials style="width:42px;height:42px;">KL</a>
+      </div>
+    </header>
+
+    <div class="filter-row reveal" style="margin-bottom:28px;">
+      <button class="filter-chip active" data-trip-tab="today">Today</button>
+      <button class="filter-chip" data-trip-tab="upcoming">Upcoming</button>
+      <button class="filter-chip" data-trip-tab="past">Past</button>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:22px;" data-trips-list></div>
+
+  </main>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notifOffcanvas">
+  <div class="offcanvas-header" style="border-bottom:1px solid rgba(var(--ink-rgb),.08);">
+    <h5 class="offcanvas-title font-display">Notifications</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="alert-item"><div class="ai-icon"><i class="bi bi-info-circle"></i></div><div><h5>Welcome to KLC</h5><p>Book your first trip and we'll build your itinerary automatically.</p></div></div>
+  </div>
+</div>
+
+<!-- Receipt Modal -->
+<div class="modal fade" id="receiptModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content klc-modal-content">
+      <div class="modal-header">
+        <div>
+          <h5 class="modal-title font-display" style="color:var(--on-brand);">Receipt</h5>
+          <span class="rm-booking" style="font-size:.8rem;color:var(--gold-light);">KLC-000000</span>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p class="rm-route" style="margin-bottom:18px;font-weight:600;color:var(--ink);">Seoul → Busan</p>
+        <div class="receipt-row"><span>Transportation</span><span class="rm-transport">₩0</span></div>
+        <div class="receipt-row"><span>Service fee</span><span class="rm-fee">₩0</span></div>
+        <div class="receipt-row total"><span>Total Paid</span><span class="rm-total">₩0</span></div>
+      </div>
+      <div class="modal-footer" style="border-top:1px solid rgba(var(--ink-rgb),.08);">
+        <button class="btn-klc btn-klc-outline" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav class="mobile-tabbar">
+  <ul>
+    <li><a href="dashboard.html"><i class="bi bi-house-door-fill"></i>Home</a></li>
+    <li><a href="explore.html"><i class="bi bi-compass"></i>Explore</a></li>
+    <li><a href="my-trips.html"><i class="bi bi-ticket-perforated"></i>Trips</a></li>
+    <li><a href="rewards.html"><i class="bi bi-award"></i>Rewards</a></li>
+    <li><a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a></li>
+  </ul>
+</nav>
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

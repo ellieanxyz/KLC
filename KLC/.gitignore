@@ -1,0 +1,9 @@
+# Runtime data — contains real accounts, password hashes and sessions. Never commit or deploy-publicly.
+server/db.json
+server/db.backup.json
+server/db.corrupt-*.json
+server/*.tmp-*
+node_modules/
+
+# Uploaded profile pictures (user data)
+uploads/

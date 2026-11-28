@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Korea · KLC — Korean Lines Corp.</title>
+<script src="js/theme.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="rail" aria-label="Primary">
+    <a href="dashboard.html" class="rail-logo">K</a>
+    <div class="rail-nav">
+      <a href="dashboard.html" class="rail-btn" data-page="dashboard.html"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+      <a href="explore.html" class="rail-btn active" data-page="explore.html"><i class="bi bi-compass"></i><span>Explore</span></a>
+      <a href="plan-trip.html" class="rail-btn" data-page="plan-trip.html"><i class="bi bi-signpost-split"></i><span>Plan</span></a>
+      <a href="my-trips.html" class="rail-btn" data-page="my-trips.html"><i class="bi bi-ticket-perforated"></i><span>Trips</span></a>
+      <a href="rewards.html" class="rail-btn" data-page="rewards.html"><i class="bi bi-award"></i><span>Rewards</span></a>
+    </div>
+    <a href="profile.html" class="rail-foot" data-user-initials>KL</a>
+  </nav>
+
+  <main class="main-area">
+
+    <header class="topbar reveal">
+      <div>
+        <span class="eyebrow">Explore South Korea</span>
+        <h1 style="margin-top:8px;">Where the Korean identity comes through.</h1>
+      </div>
+      <div class="topbar-tools">
+        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#notifOffcanvas" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+        <a href="profile.html" class="profile-avatar" data-user-initials style="width:42px;height:42px;">KL</a>
+      </div>
+    </header>
+
+    <div class="search-panel reveal" style="margin-top:0;margin-bottom:44px;">
+      <p style="color:rgba(255,253,248,.85);max-width:560px;margin:0;">Palaces, coastlines, and street markets — tap any destination for places, hours, and estimated cost. Found something you like? Add it straight to your itinerary.</p>
+    </div>
+
+    <div class="section-head reveal">
+      <span class="eyebrow">Popular destinations</span>
+      <h2>Pick your next stop.</h2>
+    </div>
+    <div class="dest-grid" style="margin-bottom:56px;">
+      <div class="dest-card reveal" data-destination="seoul">
+        <div class="dc-img" style="background-image:url('images/places/seoul-palace.svg');"></div>
+        <div class="dc-body">
+          <h4>Seoul</h4>
+          <p>The heart of Korea</p>
+          <span class="btn-klc btn-klc-outline btn-klc-sm">Explore</span>
+        </div>
+      </div>
+      <div class="dest-card reveal" data-destination="busan">
+        <div class="dc-img" style="background-image:url('images/places/busan-beach.svg');"></div>
+        <div class="dc-body">
+          <h4>Busan</h4>
+          <p>Ocean, food & culture</p>
+          <span class="btn-klc btn-klc-outline btn-klc-sm">Explore</span>
+        </div>
+      </div>
+      <div class="dest-card reveal" data-destination="jeju">
+        <div class="dc-img" style="background-image:url('images/places/jeju-island-cliff.svg');"></div>
+        <div class="dc-body">
+          <h4>Jeju</h4>
+          <p>Island escape</p>
+          <span class="btn-klc btn-klc-outline btn-klc-sm">Explore</span>
+        </div>
+      </div>
+      <div class="dest-card reveal" data-destination="gyeongju">
+        <div class="dc-img" style="background-image:url('images/places/gyeongju-temple-autumn.svg');"></div>
+        <div class="dc-body">
+          <h4>Gyeongju</h4>
+          <p>History of Korea</p>
+          <span class="btn-klc btn-klc-outline btn-klc-sm">Explore</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head reveal">
+      <span class="eyebrow">Local activities</span>
+      <h2>Things to do, curated by KLC.</h2>
+    </div>
+    <div class="feature-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:56px;">
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/gyeongbokgung-palace.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Gyeongbokgung Palace</h4>
+          <p><span class="stars">★★★★★</span> Historical palace in Seoul</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Gyeongbokgung Palace" data-add-source="Explore" data-place-city="Seoul">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/hongdae-nightlife.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Hongdae</h4>
+          <p><span class="stars">★★★★☆</span> Shopping, cafes and nightlife</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Hongdae" data-add-source="Explore" data-place-city="Seoul">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/haeundae-beach-busan.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Haeundae Beach</h4>
+          <p><span class="stars">★★★★★</span> Busan's famous beach</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Haeundae Beach" data-add-source="Explore" data-place-city="Busan">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/bukchon-hanok-village.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Bukchon Hanok Village</h4>
+          <p><span class="stars">★★★★★</span> Traditional alleys in Seoul</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Bukchon Hanok Village" data-add-source="Explore" data-place-city="Seoul">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/jagalchi-market-busan.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Jagalchi Market</h4>
+          <p><span class="stars">★★★★☆</span> Korea's largest seafood market, Busan</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Jagalchi Market" data-add-source="Explore" data-place-city="Busan">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/seongsan-ilchulbong-jeju.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Seongsan Ilchulbong</h4>
+          <p><span class="stars">★★★★★</span> Jeju's iconic Sunrise Peak</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Seongsan Ilchulbong" data-add-source="Explore" data-place-city="Jeju">Add to Itinerary</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head reveal" id="dining">
+      <span class="eyebrow">Eat like a local</span>
+      <h2>Dining across Korea.</h2>
+    </div>
+    <div class="feature-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:56px;">
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/koreanbbq-restaurant.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Korean BBQ House</h4>
+          <p><span class="stars">★★★★★</span> Seoul</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Korean BBQ House" data-add-source="Dining" data-place-city="Seoul">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/gwangjang-market-food.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Gwangjang Market</h4>
+          <p><span class="stars">★★★★☆</span> Seoul</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Gwangjang Market" data-add-source="Dining" data-place-city="Seoul">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/myeongdong-streetfood.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Myeongdong Street Food</h4>
+          <p><span class="stars">★★★★☆</span> Seoul</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Myeongdong Street Food" data-add-source="Dining" data-place-city="Seoul">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/biff-square-busan.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">BIFF Square Street Food</h4>
+          <p><span class="stars">★★★★☆</span> Busan</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="BIFF Square Street Food" data-add-source="Dining" data-place-city="Busan">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/blackpork-jeju-bbq.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Black Pork Street</h4>
+          <p><span class="stars">★★★★★</span> Jeju</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Black Pork Street" data-add-source="Dining" data-place-city="Jeju">Add to Itinerary</button>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <div class="dc-img" style="background-image:url('images/places/hwangnidan-cafe-korea.svg');"></div>
+        <div class="dc-body">
+          <h4 style="font-size:1.05rem;">Hwangnidan-gil Cafes</h4>
+          <p><span class="stars">★★★★☆</span> Gyeongju</p>
+          <button class="btn-klc btn-klc-outline btn-klc-sm" style="margin-top:12px;" data-add-activity="Hwangnidan-gil Cafes" data-add-source="Dining" data-place-city="Gyeongju">Add to Itinerary</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head reveal">
+      <span class="eyebrow">Korea through travelers</span>
+      <h2>Popular photos & inspiration.</h2>
+    </div>
+    <div class="photo-gallery reveal">
+      <div class="photo-tile" style="background-image:url('images/places/seoul-night-city.svg');"><div class="dt-name">Seoul at Night</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/cherryblossom-seoul.svg');"><div class="dt-name">Cherry Blossoms</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/busan-coastline.svg');"><div class="dt-name">Busan Coastline</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/hanbok-traditional.svg');"><div class="dt-name">Traditional Korea</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/jeju-sunrise.svg');"><div class="dt-name">Jeju at Sunrise</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/gyeongju-pond-night.svg');"><div class="dt-name">Wolji Pond at Night</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/gyeongju-autumn-tumuli.svg');"><div class="dt-name">Autumn in Gyeongju</div></div>
+      <div class="photo-tile" style="background-image:url('images/places/hanokvillage-alley.svg');"><div class="dt-name">Hanok Village Alleys</div></div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Destination Detail Modal -->
+<div class="modal fade" id="destModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content" style="border-radius:20px;overflow:hidden;border:none;">
+      <div class="dm-hero" style="height:220px;background-size:cover;background-position:center;position:relative;">
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" style="position:absolute;top:16px;right:16px;"></button>
+        <div style="position:absolute;bottom:0;left:0;right:0;padding:22px 28px;background:linear-gradient(0deg,rgba(var(--ink-rgb),.85),transparent);">
+          <h3 class="dm-title" style="color:var(--on-brand);">Seoul</h3>
+          <p class="dm-sub" style="color:rgba(255,253,248,.85);">Explore the capital of South Korea</p>
+        </div>
+      </div>
+      <div class="modal-body" style="padding:26px 28px;">
+        <h5 style="font-family:var(--font-display);margin-bottom:6px;color:var(--heading);">Popular Places</h5>
+        <div class="dm-places"></div>
+      </div>
+      <div class="modal-footer" style="border-top:1px solid rgba(var(--ink-rgb),.08);">
+        <button class="btn-klc btn-klc-outline" data-bs-dismiss="modal">Close</button>
+        <a href="plan-trip.html" class="btn-klc btn-klc-primary">Book Transportation</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add to Itinerary Modal (day + time picker) -->
+<div class="modal fade" id="addToItineraryModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content klc-modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-display" style="color:var(--on-brand);">Add to Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p style="font-weight:700;color:var(--ink);margin-bottom:18px;"><i class="bi bi-geo-alt-fill" style="color:var(--link);"></i> <span class="ati-place-name">Place name</span></p>
+        <div class="field">
+          <label>Which day?</label>
+          <div id="atiDayList" class="ati-day-list"></div>
+          <p class="ati-hint" style="display:none;"></p>
+        </div>
+        <div class="field" style="margin-bottom:0;">
+          <label for="atiTime">Time (optional)</label>
+          <div class="input-wrap"><input type="text" id="atiTime" placeholder="e.g. 2:00 PM"></div>
+        </div>
+      </div>
+      <div class="modal-footer" style="border-top:1px solid rgba(var(--ink-rgb),.08);">
+        <button type="button" class="btn-klc btn-klc-outline" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" id="atiConfirm" class="btn-klc btn-klc-primary">Add to Itinerary</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notifOffcanvas">
+  <div class="offcanvas-header" style="border-bottom:1px solid rgba(var(--ink-rgb),.08);">
+    <h5 class="offcanvas-title font-display">Notifications</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="alert-item"><div class="ai-icon"><i class="bi bi-info-circle"></i></div><div><h5>Welcome to KLC</h5><p>Book your first trip and we'll build your itinerary automatically.</p></div></div>
+  </div>
+</div>
+
+<nav class="mobile-tabbar">
+  <ul>
+    <li><a href="dashboard.html"><i class="bi bi-house-door-fill"></i>Home</a></li>
+    <li><a href="explore.html"><i class="bi bi-compass"></i>Explore</a></li>
+    <li><a href="my-trips.html"><i class="bi bi-ticket-perforated"></i>Trips</a></li>
+    <li><a href="rewards.html"><i class="bi bi-award"></i>Rewards</a></li>
+    <li><a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a></li>
+  </ul>
+</nav>
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

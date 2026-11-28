@@ -1,0 +1,14 @@
+{
+  "name": "klc",
+  "version": "1.1.0",
+  "description": "KLC \u2014 Korean Lines Corp. travel planning platform (zero-dependency Node.js app)",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test tests/api.test.js",
+    "photos": "node tools/photo-slots.js"
+  }
+}

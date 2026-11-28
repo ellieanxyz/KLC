@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile · KLC — Korean Lines Corp.</title>
+<script src="js/theme.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="rail" aria-label="Primary">
+    <a href="dashboard.html" class="rail-logo">K</a>
+    <div class="rail-nav">
+      <a href="dashboard.html" class="rail-btn" data-page="dashboard.html"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+      <a href="explore.html" class="rail-btn" data-page="explore.html"><i class="bi bi-compass"></i><span>Explore</span></a>
+      <a href="plan-trip.html" class="rail-btn" data-page="plan-trip.html"><i class="bi bi-signpost-split"></i><span>Plan</span></a>
+      <a href="my-trips.html" class="rail-btn" data-page="my-trips.html"><i class="bi bi-ticket-perforated"></i><span>Trips</span></a>
+      <a href="rewards.html" class="rail-btn" data-page="rewards.html"><i class="bi bi-award"></i><span>Rewards</span></a>
+    </div>
+    <a href="profile.html" class="rail-foot" data-user-initials>KL</a>
+  </nav>
+
+  <main class="main-area">
+
+    <header class="topbar reveal">
+      <div>
+        <span class="eyebrow">My KLC</span>
+        <h1 style="margin-top:8px;">Profile & Settings</h1>
+      </div>
+      <div class="topbar-tools">
+        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#notifOffcanvas" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+      </div>
+    </header>
+
+    <div class="profile-head reveal">
+      <div class="avatar-wrap">
+        <div class="big-avatar" data-user-initials>KL</div>
+        <button type="button" class="avatar-edit" data-avatar-change aria-label="Change profile picture"><i class="bi bi-camera-fill"></i></button>
+      </div>
+      <div>
+        <h1 style="margin-top:0;font-size:1.9rem;" data-user-name>Traveler</h1>
+        <p style="margin-top:4px;"><span data-user-tier>Bronze</span> Member · <span data-points-display>0</span> points · <span data-user-email>you@example.com</span></p>
+      </div>
+      <button type="button" class="btn-klc btn-klc-outline" style="margin-left:auto;" data-edit-profile>Edit Profile</button>
+    </div>
+
+    <div class="dash-grid">
+      <div class="dash-col">
+        <div class="widget reveal">
+          <div class="widget-head"><h3>Account</h3></div>
+          <div class="settings-list">
+            <a href="#" data-edit-profile><span><i class="bi bi-person"></i> Personal Information</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-avatar-change><span><i class="bi bi-camera"></i> Change Profile Photo</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-avatar-remove style="display:none;"><span><i class="bi bi-person-x"></i> Remove Profile Photo</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-coming-soon="Payment Methods"><span><i class="bi bi-credit-card"></i> Payment Methods</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-coming-soon="Language"><span><i class="bi bi-translate"></i> Language</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-coming-soon="Currency"><span><i class="bi bi-currency-exchange"></i> Currency</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-coming-soon="Notification settings"><span><i class="bi bi-bell"></i> Notifications</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-coming-soon="Privacy & Security"><span><i class="bi bi-shield-lock"></i> Privacy & Security</span><i class="bi bi-chevron-right"></i></a>
+          </div>
+        </div>
+
+        <div class="widget reveal">
+          <div class="widget-head"><h3>Appearance</h3></div>
+          <p style="font-size:.85rem;margin:0 0 14px;">Choose how KLC looks. It&rsquo;s saved to your account, so it follows you to other devices.</p>
+          <div class="theme-grid" data-theme-picker role="radiogroup" aria-label="Theme"></div>
+        </div>
+
+        <div class="widget reveal">
+          <div class="widget-head"><h3>Help & Support</h3></div>
+          <div class="settings-list">
+            <a href="#" data-coming-soon="Help Center"><span><i class="bi bi-question-circle"></i> Help Center</span><i class="bi bi-chevron-right"></i></a>
+            <a href="my-trips.html"><span><i class="bi bi-x-circle"></i> Cancel a Trip</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" data-coming-soon="Contact support"><span><i class="bi bi-headset"></i> Contact Support</span><i class="bi bi-chevron-right"></i></a>
+            <a href="#" id="signOutLink"><span><i class="bi bi-box-arrow-right"></i> Sign Out</span><i class="bi bi-chevron-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-col">
+        <div class="widget rewards-mini reveal">
+          <div class="widget-head"><h3 style="color:var(--on-brand);">Membership</h3><a href="rewards.html" style="color:var(--gold-light);">View Rewards</a></div>
+          <div class="rewards-points"><span data-points-display>0</span> <span style="font-size:.9rem;font-family:var(--font-body);color:rgba(255,253,248,.75);">pts · <span data-user-tier>Bronze</span></span></div>
+          <div class="progress-klc"><span data-points-bar style="width:4%;"></span></div>
+        </div>
+
+        <div class="widget reveal">
+          <div class="widget-head"><h3>Travel Preferences</h3></div>
+          <div data-travel-prefs></div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notifOffcanvas">
+  <div class="offcanvas-header" style="border-bottom:1px solid rgba(var(--ink-rgb),.08);">
+    <h5 class="offcanvas-title font-display">Notifications</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="alert-item"><div class="ai-icon"><i class="bi bi-info-circle"></i></div><div><h5>Welcome to KLC</h5><p>Book your first trip and we'll build your itinerary automatically.</p></div></div>
+  </div>
+</div>
+
+<!-- Edit Profile Modal -->
+<div class="modal fade" id="editProfileModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content klc-modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-display" style="color:var(--on-brand);">Edit Profile</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <form>
+        <div class="modal-body">
+          <div class="field">
+            <label for="editName">Full name</label>
+            <div class="input-wrap"><input type="text" id="editName" required></div>
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="editEmail">Email address</label>
+            <div class="input-wrap"><input type="email" id="editEmail" required></div>
+          </div>
+        </div>
+        <div class="modal-footer" style="border-top:1px solid rgba(var(--ink-rgb),.08);">
+          <button type="button" class="btn-klc btn-klc-outline" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn-klc btn-klc-primary">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<input type="file" id="avatarFile" accept="image/jpeg,image/png,image/webp,image/gif" hidden>
+<div class="modal fade" id="avatarModal" tabindex="-1" aria-labelledby="avatarModalTitle">
+  <div class="modal-dialog modal-dialog-centered modal-sm">
+    <div class="modal-content klc-modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-display" id="avatarModalTitle" style="color:var(--on-brand);">New profile photo</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" style="text-align:center;">
+        <img id="avatarPreview" class="avatar-preview" alt="Preview of your new profile picture" width="160" height="160">
+        <p style="font-size:.8rem;margin:14px 0 6px;">Your photo is cropped to a centered square.</p>
+        <button type="button" class="btn-klc btn-klc-outline btn-klc-sm" id="avatarPickAnother"><i class="bi bi-image"></i> Choose another</button>
+        <div id="avatarError" role="alert" style="display:none;color:var(--danger);font-size:.82rem;margin-top:12px;"></div>
+      </div>
+      <div class="modal-footer" style="border-top:1px solid rgba(var(--ink-rgb),.08);">
+        <button type="button" class="btn-klc btn-klc-outline" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn-klc btn-klc-primary" id="avatarSave">Use this photo</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav class="mobile-tabbar">
+  <ul>
+    <li><a href="dashboard.html"><i class="bi bi-house-door-fill"></i>Home</a></li>
+    <li><a href="explore.html"><i class="bi bi-compass"></i>Explore</a></li>
+    <li><a href="my-trips.html"><i class="bi bi-ticket-perforated"></i>Trips</a></li>
+    <li><a href="rewards.html"><i class="bi bi-award"></i>Rewards</a></li>
+    <li><a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a></li>
+  </ul>
+</nav>
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

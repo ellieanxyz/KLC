@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan a Trip · KLC — Korean Lines Corp.</title>
+<script src="js/theme.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="rail" aria-label="Primary">
+    <a href="dashboard.html" class="rail-logo">K</a>
+    <div class="rail-nav">
+      <a href="dashboard.html" class="rail-btn" data-page="dashboard.html"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+      <a href="explore.html" class="rail-btn" data-page="explore.html"><i class="bi bi-compass"></i><span>Explore</span></a>
+      <a href="plan-trip.html" class="rail-btn active" data-page="plan-trip.html"><i class="bi bi-signpost-split"></i><span>Plan</span></a>
+      <a href="my-trips.html" class="rail-btn" data-page="my-trips.html"><i class="bi bi-ticket-perforated"></i><span>Trips</span></a>
+      <a href="rewards.html" class="rail-btn" data-page="rewards.html"><i class="bi bi-award"></i><span>Rewards</span></a>
+    </div>
+    <a href="profile.html" class="rail-foot" data-user-initials>KL</a>
+  </nav>
+
+  <main class="main-area">
+
+    <header class="topbar reveal">
+      <div>
+        <span class="eyebrow">Transportation</span>
+        <h1 style="margin-top:8px;">Plan your route across Korea.</h1>
+      </div>
+      <div class="topbar-tools">
+        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#notifOffcanvas" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+        <a href="profile.html" class="profile-avatar" data-user-initials style="width:42px;height:42px;">KL</a>
+      </div>
+    </header>
+
+    <div class="search-panel reveal" style="margin-top:0;">
+      <form id="routeSearchForm">
+        <div class="search-form-grid">
+          <div class="field">
+            <label for="fromCity">From</label>
+            <select id="fromCity">
+              <option value="Seoul">Seoul</option>
+              <option value="Busan">Busan</option>
+              <option value="Jeju">Jeju</option>
+              <option value="Gyeongju">Gyeongju</option>
+            </select>
+          </div>
+          <button type="button" class="swap-btn" aria-label="Swap"><i class="bi bi-arrow-left-right"></i></button>
+          <div class="field">
+            <label for="toCity">To</label>
+            <select id="toCity">
+              <option value="Seoul">Seoul</option>
+              <option value="Busan" selected>Busan</option>
+              <option value="Jeju">Jeju</option>
+              <option value="Gyeongju">Gyeongju</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tripDate">Date</label>
+            <input type="date" id="tripDate" data-today-input>
+          </div>
+          <div class="field">
+            <label for="paxSelect">Passengers</label>
+            <select id="paxSelect">
+              <option value="1">1 Adult</option>
+              <option value="2">2 Adults</option>
+              <option value="3">3 Adults</option>
+              <option value="4">4 Adults</option>
+              <option value="1c">1 Adult, 1 Child</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-klc btn-klc-gold"><i class="bi bi-search"></i>&nbsp; Search</button>
+        </div>
+      </form>
+      <p id="routeSearchError" style="display:none;color:var(--gold-light);font-size:.82rem;margin-top:14px;margin-bottom:0;"></p>
+    </div>
+
+    <div id="resultsSection" style="display:none;">
+      <div class="mode-tabs mode-tabs-light reveal" style="margin:36px 0 8px;">
+        <button class="mode-tab active" data-mode="all">All</button>
+        <button class="mode-tab" data-mode="ktx">KTX</button>
+        <button class="mode-tab" data-mode="bus">Bus</button>
+        <button class="mode-tab" data-mode="flight">Flight</button>
+      </div>
+
+      <div class="results-toolbar">
+        <div>
+          <h3 style="font-size:1.3rem;" id="resultsHeading">Seoul → Busan</h3>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="filter-row">
+            <button class="filter-chip active" data-sort="fastest">Fastest</button>
+            <button class="filter-chip" data-sort="cheapest">Cheapest</button>
+            <button class="filter-chip" data-sort="earliest">Earliest</button>
+          </div>
+          <select class="sort-select">
+            <option value="recommended">Sort: Recommended</option>
+            <option value="price">Sort: Price low–high</option>
+            <option value="duration">Sort: Duration</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:20px;" data-results-list></div>
+    </div>
+
+    <div id="emptyResultsState" class="empty-state reveal" style="padding:80px 20px;">
+      <i class="bi bi-signpost-split"></i>
+      <p style="margin-top:10px;">Choose where you're headed and search to see available KTX, bus, and flight options.</p>
+    </div>
+
+  </main>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notifOffcanvas">
+  <div class="offcanvas-header" style="border-bottom:1px solid rgba(var(--ink-rgb),.08);">
+    <h5 class="offcanvas-title font-display">Notifications</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="alert-item"><div class="ai-icon"><i class="bi bi-info-circle"></i></div><div><h5>Welcome to KLC</h5><p>Book your first trip and we'll build your itinerary automatically.</p></div></div>
+  </div>
+</div>
+
+<nav class="mobile-tabbar">
+  <ul>
+    <li><a href="dashboard.html"><i class="bi bi-house-door-fill"></i>Home</a></li>
+    <li><a href="explore.html"><i class="bi bi-compass"></i>Explore</a></li>
+    <li><a href="my-trips.html"><i class="bi bi-ticket-perforated"></i>Trips</a></li>
+    <li><a href="rewards.html"><i class="bi bi-award"></i>Rewards</a></li>
+    <li><a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a></li>
+  </ul>
+</nav>
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

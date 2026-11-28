@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Itinerary · KLC — Korean Lines Corp.</title>
+<script src="js/theme.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="rail" aria-label="Primary">
+    <a href="dashboard.html" class="rail-logo">K</a>
+    <div class="rail-nav">
+      <a href="dashboard.html" class="rail-btn" data-page="dashboard.html"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+      <a href="explore.html" class="rail-btn" data-page="explore.html"><i class="bi bi-compass"></i><span>Explore</span></a>
+      <a href="plan-trip.html" class="rail-btn" data-page="plan-trip.html"><i class="bi bi-signpost-split"></i><span>Plan</span></a>
+      <a href="my-trips.html" class="rail-btn active" data-page="my-trips.html"><i class="bi bi-ticket-perforated"></i><span>Trips</span></a>
+      <a href="rewards.html" class="rail-btn" data-page="rewards.html"><i class="bi bi-award"></i><span>Rewards</span></a>
+    </div>
+    <a href="profile.html" class="rail-foot" data-user-initials>KL</a>
+  </nav>
+
+  <main class="main-area">
+
+    <a href="my-trips.html" style="font-size:.85rem;font-weight:700;color:var(--link);display:inline-flex;align-items:center;gap:6px;margin-bottom:14px;"><i class="bi bi-arrow-left"></i> Back to My Trips</a>
+
+    <header class="topbar reveal">
+      <div>
+        <span class="eyebrow">Every trip, every day</span>
+        <h1 style="margin-top:8px;">My Itinerary</h1>
+      </div>
+      <div class="topbar-tools">
+        <button type="button" class="btn-klc btn-klc-primary btn-klc-sm" id="addDayBtn"><i class="bi bi-calendar-plus"></i>&nbsp; Add Day</button>
+        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#notifOffcanvas" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+      </div>
+    </header>
+    <p class="reveal" style="max-width:640px;margin:-16px 0 30px;">When you book a trip on Plan a Trip, KLC automatically builds a suggested day-by-day itinerary for that destination below. Keep it as-is, or add and remove activities freely.</p>
+
+    <div class="dash-grid">
+      <div class="dash-col">
+
+        <div data-itinerary-trips style="display:flex;flex-direction:column;gap:16px;"></div>
+        <div data-itinerary-full></div>
+
+      </div>
+
+      <div class="dash-col">
+        <div class="widget weather-card reveal" data-weather="compact" aria-live="polite"></div>
+
+        <div class="widget reveal" data-packing-list>
+          <div class="widget-head"><h3>Packing List</h3><span data-pack-count style="font-size:.78rem;color:var(--ink-faint);"></span></div>
+          <div class="progress-klc"><span data-pack-progress style="width:0%;"></span></div>
+          <div class="pack-groups"></div>
+          <button type="button" class="btn-klc btn-klc-outline btn-klc-sm btn-klc-block" style="margin-top:14px;" data-add-item-toggle><i class="bi bi-plus-lg"></i> Add Item</button>
+          <form class="add-item-form">
+            <input type="text" placeholder="e.g. Sunglasses" maxlength="40">
+            <button type="submit" class="btn-klc btn-klc-primary btn-klc-sm">Add</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notifOffcanvas">
+  <div class="offcanvas-header" style="border-bottom:1px solid rgba(var(--ink-rgb),.08);">
+    <h5 class="offcanvas-title font-display">Notifications</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="alert-item"><div class="ai-icon"><i class="bi bi-info-circle"></i></div><div><h5>Welcome to KLC</h5><p>Book your first trip and we'll build your itinerary automatically.</p></div></div>
+  </div>
+</div>
+
+<nav class="mobile-tabbar">
+  <ul>
+    <li><a href="dashboard.html"><i class="bi bi-house-door-fill"></i>Home</a></li>
+    <li><a href="explore.html"><i class="bi bi-compass"></i>Explore</a></li>
+    <li><a href="my-trips.html"><i class="bi bi-ticket-perforated"></i>Trips</a></li>
+    <li><a href="rewards.html"><i class="bi bi-award"></i>Rewards</a></li>
+    <li><a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a></li>
+  </ul>
+</nav>
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
